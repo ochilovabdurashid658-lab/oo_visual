@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "oo_visuals",
+  "version": "${version}",
+  "name": "o.o_visuals",
+  "description": "Visual client mod: hitbox, sprint, autoaim, FPS booster, swing animations, target HUD, nametags. Menu: P",
+  "authors": ["o.o"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["oo.visuals.OOVisuals"]
+  },
+  "mixins": [
+    { "config": "oo_visuals.mixins.json", "environment": "client" }
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "oo.visuals.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["EntityMixin", "HeldItemRendererMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
